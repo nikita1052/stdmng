@@ -1,0 +1,2 @@
+# stdmng
+student detail
